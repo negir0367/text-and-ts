@@ -1,5 +1,5 @@
 import { resend } from './lib/resend.ts';
-import Verificationemail from '../../../emails/verificationemail.ts';
+import Verificationemail from '../../emails/verificationemail.ts';
 import { Apiresponse } from '../type/Apiresponse.ts';
 
 const sendverification = async (
